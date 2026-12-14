@@ -20,9 +20,8 @@ Here are some ideas to get you started:
 
 <!-- <h1 align="center">Hi 👋, I'm Harsh Bhardwaj</h1> -->
 <h3 align="center">Passionate about coding and problem-solving | Skilled in MERN Stack, Java & Microsoft SQL Server | Experienced in Database Management | Always eager to learn, innovate, and build impactful solutions</h3>
-
+<br clear="all" />
 <img align="right" width="400" src="https://camo.githubusercontent.com/acc28d1def7010ef2f537b36c6176d82c21e75c9cfa02bad436931272162575c/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f3733303730332f73637265656e73686f74732f363538313234332f6176656e746f2e676966">
-
 
 - 🔭 I’m currently working in **HCL Technologies**
 
